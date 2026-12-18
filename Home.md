@@ -1,0 +1,1 @@
+https://github.com/ImAutomating/pterodactyl-installer/blob/master/wiki/Home.md
