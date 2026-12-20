@@ -4,7 +4,7 @@ Start with the first error and the selected menu option. A failure during databa
 
 | What you see | What to check |
 | --- | --- |
-| The launcher cannot download the installer | Check DNS, HTTPS access to GitHub, free temporary space and the [release branch](https://github.com/ImAutomating/pterodactyl-installer/tree/release-v2). Wait for connectivity to return before retrying. |
+| The launcher cannot download the installer | Check DNS, HTTPS access to GitHub, free temporary space and the [master branch](https://github.com/ImAutomating/pterodactyl-installer/tree/master). Wait for connectivity to return before retrying. |
 | The menu rejects the operating system | Compare `/etc/os-release` and `uname -m` with the [requirements](https://github.com/ImAutomating/pterodactyl-installer/wiki/Requirements). |
 | GitHub lookup or SHA-256 verification fails | Check Python 3, GitHub connectivity and whether the release asset is available. Never bypass verification. |
 | An existing Panel or Wings installation was detected | Use **5** to check it. For a 1.x Panel, use **3**. Preserve existing directories. |
