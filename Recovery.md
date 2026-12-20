@@ -8,8 +8,8 @@ The installer prints the exact private directory during maintenance. The followi
 
 | Operation | Local backup under `/root` | Recovery guide |
 | --- | --- | --- |
-| V1 migration | `automating-v1.*` | [Restore a V1 Panel](https://github.com/ImAutomating/pterodactyl-installer/blob/release-v2/docs/RECOVERY.md) |
-| Panel 2.x update | `automating-panel.*` | [Restore a 2.x Panel](https://github.com/ImAutomating/pterodactyl-installer/blob/release-v2/docs/UPDATE-RECOVERY.md) |
+| V1 migration | `automating-v1.*` | [Restore a V1 Panel](https://github.com/ImAutomating/pterodactyl-installer/blob/master/docs/RECOVERY.md) |
+| Panel 2.x update | `automating-panel.*` | [Restore a 2.x Panel](https://github.com/ImAutomating/pterodactyl-installer/blob/master/docs/UPDATE-RECOVERY.md) |
 | Wings update | `automating-wings.*` | Previous `wings` binary and `config.yml` only |
 
 ## Panel
