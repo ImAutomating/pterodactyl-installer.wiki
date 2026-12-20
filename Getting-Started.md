@@ -2,7 +2,7 @@
 
 1. [Check the operating system and tools](https://github.com/ImAutomating/pterodactyl-installer/wiki/Requirements). Use a disposable VM for a first run. For a live machine, take a snapshot and make sure you can restore it independently.
 2. Decide which machine will host the Panel and which will run Wings. For HTTPS, prepare public hostnames that resolve to the right machine. Check both IPv4 and IPv6 records if present.
-3. Review the [launcher](https://github.com/ImAutomating/pterodactyl-installer/blob/release-v2/cpanel/pterodactyl.sh) and [installer source](https://github.com/ImAutomating/pterodactyl-installer/tree/release-v2). The command runs downloaded code with administrator privileges.
+3. Review the [launcher](https://github.com/ImAutomating/pterodactyl-installer/blob/master/cpanel/pterodactyl.sh) and [installer source](https://github.com/ImAutomating/pterodactyl-installer/tree/master). The command runs downloaded code with administrator privileges.
 4. On the target Linux host, open a root Bash shell and run the command below.
 
 ```bash
