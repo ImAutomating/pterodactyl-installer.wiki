@@ -19,4 +19,4 @@ The **Panel** is the website where you manage users, nodes and game servers. **W
 
 Automating V2 is an independent release candidate. The installer version shown at the top of the menu is separate from the versions of Panel and Wings.
 
-[Frequently asked questions](https://github.com/ImAutomating/pterodactyl-installer/wiki/FAQ) · [Changelog](https://github.com/ImAutomating/pterodactyl-installer/wiki/Changelog) · [Credits and licence](https://github.com/ImAutomating/pterodactyl-installer/wiki/Credits) · [V2 source](https://github.com/ImAutomating/pterodactyl-installer/tree/release-v2)
+[Frequently asked questions](https://github.com/ImAutomating/pterodactyl-installer/wiki/FAQ) · [Changelog](https://github.com/ImAutomating/pterodactyl-installer/wiki/Changelog) · [Credits and licence](https://github.com/ImAutomating/pterodactyl-installer/wiki/Credits) · [V2 source](https://github.com/ImAutomating/pterodactyl-installer/tree/master)
